@@ -1063,7 +1063,7 @@ MonoBehaviour:
   airMultiplier: 0.4
   sprintKey: 304
   sprintForwardOnly: 1
-  jumpForce: 12
+  jumpForce: 8
   jumpCooldown: 0.25
   jumpKey: 32
   playerHeight: 2
